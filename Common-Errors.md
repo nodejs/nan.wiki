@@ -1,0 +1,1 @@
+Never use v8::Function::Call directly, it will lead to strange runtime failure with callbacks not getting called. Use NanMakeCallback or NanCallback instead. They wrap node::MakeCallback.
