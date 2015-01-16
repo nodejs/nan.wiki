@@ -47,7 +47,7 @@ NanReturnValue
 NanDisposePersistent(\1)
 
 (\S+)\s*=\s*(v8\:\:)?Persistent<(v8\:\:)?(\S+)>::New\((.+)\)
-NanAssignPersistent(\3\4, \1, \5)
+NanAssignPersistent(\1, \5)
 
 (v8\:\:)?Local\s*<\s*(\S*)>\s*\:\:\s*New\s*\(
 NanNew<\2>(
